@@ -5,4 +5,3 @@ epochs: 100
 batch: 16
 seed: 0
 patience: 30
-# everything else = ultralytics defaults (this is the control)
